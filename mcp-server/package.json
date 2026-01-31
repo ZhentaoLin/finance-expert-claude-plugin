@@ -1,0 +1,26 @@
+{
+  "name": "finance-expert-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for finance expert system with RAG and calculation capabilities",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "ingest": "tsx src/knowledge/ingest.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "chromadb": "^1.9.2",
+    "openai": "^4.73.0",
+    "pdf-parse": "^1.1.1",
+    "glob": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/pdf-parse": "^1.1.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

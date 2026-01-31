@@ -1,0 +1,16 @@
+# Dependencies
+mcp-server/node_modules/
+
+# Build output (can be rebuilt)
+mcp-server/dist/
+
+# ChromaDB data (user-specific)
+mcp-server/data/chroma/
+mcp-server/data/chromadb-venv/
+mcp-server/data/*.log
+
+# API keys - NEVER commit this
+.mcp.json
+
+# OS files
+.DS_Store

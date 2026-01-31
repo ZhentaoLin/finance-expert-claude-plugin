@@ -1,0 +1,15 @@
+{
+  "name": "finance-expert",
+  "version": "1.0.0",
+  "description": "Finance expert system combining knowledge from investment, corporate finance, and financial accounting textbooks with calculation capabilities",
+  "author": "zhelin",
+  "commands": [
+    "commands/finance.md",
+    "commands/invest.md",
+    "commands/analyze.md",
+    "commands/calculate.md"
+  ],
+  "skills": [
+    "skills/finance-expert.md"
+  ]
+}

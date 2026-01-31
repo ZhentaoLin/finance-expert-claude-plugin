@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "finance-expert": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/mcp-server/dist/index.js"],
+      "env": {
+        "OPENAI_API_KEY": "your-openai-api-key-here",
+        "CHROMA_HOST": "http://localhost:8000"
+      }
+    }
+  }
+}
